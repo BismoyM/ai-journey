@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# --- AI journey additions ---
+.ipynb_checkpoints/
+*.pkl
+*.pt
+*.onnx
+.DS_Store
+
+# pytest
+.pytest_cache/

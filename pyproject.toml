@@ -1,0 +1,17 @@
+[project]
+name = "ai-journey"
+version = "0.1.0"
+description = "From SDET to AI Engineer — my hands-on AI mastery journey"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyterlab>=4.6.3",
+    "matplotlib>=3.11.1",
+    "numpy>=2.5.2",
+    "pandas>=3.0.5",
+    "pytest>=9.1.1",
+    "scikit-learn>=1.9.0",
+]
+
+[tool.uv]
+package = false
