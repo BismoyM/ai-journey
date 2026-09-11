@@ -1,0 +1,20 @@
+{
+  "day": 1,
+  "concept_index": 1,
+  "concept_id": "data",
+  "attempts": 1,
+  "confidence": 0.6,
+  "status": "PARTIAL",
+  "history": [
+    {
+      "concept_id": "what_is_machine_learning",
+      "result": "mastered",
+      "note": "corrected after 1 retry: rule/model comes after examples+answers"
+    },
+    {
+      "concept_id": "data",
+      "result": "in_progress",
+      "note": "correctly identified 2 features (failed_retries, foreign_country) and labels (anomalous, expected_decision=fraud) after guidance"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "day": 1,
+  "concept_index": 0,
+  "concept_id": "what_is_machine_learning",
+  "attempts": 4,
+  "confidence": 0.0,
+  "status": "NEEDS_REVIEW",
+  "history": [
+    {
+      "concept_id": "what_is_machine_learning",
+      "answer": "before ",
+      "result": "NEEDS_REVIEW",
+      "attempt": 1
+    },
+    {
+      "concept_id": "what_is_machine_learning",
+      "answer": " before the examples",
+      "result": "NEEDS_REVIEW",
+      "attempt": 2
+    },
+    {
+      "concept_id": "what_is_machine_learning",
+      "answer": " before the examples",
+      "result": "NEEDS_REVIEW",
+      "attempt": 3
+    },
+    {
+      "concept_id": "what_is_machine_learning",
+      "answer": " before the examples",
+      "result": "NEEDS_REVIEW",
+      "attempt": 4
+    }
+  ]
+}
